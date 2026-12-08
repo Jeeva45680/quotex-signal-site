@@ -2,11 +2,11 @@
   "signals": [
     {
       "date": "08/12/2026",
-      "time": "08:20:06",
+      "time": "20:37:18",
       "market": "FOREX",
       "pair": "EUR/USD",
-      "signal": "WAIT",
-      "confidence": 66,
+      "signal": "BUY",
+      "confidence": 63,
       "wins": 0,
       "losses": 0
     }
